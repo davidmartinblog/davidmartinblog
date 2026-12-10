@@ -13,8 +13,7 @@ React and TypeScript to rollout, and I trade options and futures on tools I buil
 
 Most of my work lives in private or company repositories. What I can share is here:
 
-| Repo | What it is |
-|---|---|
-| [breakout-levels-indicator](https://github.com/davidmartinblog/breakout-levels-indicator) | A free TradingView and Webull indicator that draws each day's upper and lower levels from the chart's own bars, built from a written spec and tested against a separate implementation. |
+- **[breakout-levels-indicator](https://github.com/davidmartinblog/breakout-levels-indicator)**: a free TradingView and Webull indicator that draws each day's upper and lower levels from the chart's own bars, built from a written spec and tested against a separate implementation.
+- **[index-breadth-indicator](https://github.com/davidmartinblog/index-breadth-indicator)**: a TradingView and thinkorswim indicator that shows whether an index move is broad or carried by a few giants. The thinkorswim version is generated from the TradingView one so they can't drift apart.
 
 LinkedIn: [linkedin.com/in/uxhacks](https://www.linkedin.com/in/uxhacks)
