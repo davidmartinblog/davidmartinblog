@@ -15,5 +15,6 @@ Most of my work lives in private or company repositories. What I can share is he
 
 - **[breakout-levels-indicator](https://github.com/davidmartinblog/breakout-levels-indicator)**: a free TradingView and Webull indicator that draws each day's upper and lower levels from the chart's own bars, built from a written spec and tested against a separate implementation.
 - **[index-breadth-indicator](https://github.com/davidmartinblog/index-breadth-indicator)**: a TradingView and thinkorswim indicator that shows whether an index move is broad or carried by a few giants. The thinkorswim version is generated from the TradingView one so they can't drift apart.
+- **[risk-reward-calculator](https://github.com/davidmartinblog/risk-reward-calculator)**: a Tradovate drawing tool that turns three drags into entry, stop and a target ladder, with dollar risk, position size and R for 19 futures contracts. Zero install, 75 tests.
 
 LinkedIn: [linkedin.com/in/uxhacks](https://www.linkedin.com/in/uxhacks)
